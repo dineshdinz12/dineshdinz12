@@ -27,19 +27,19 @@ $\large{\color{#B8B8B8}\text{Backend and AI Systems Engineer}}$
 </td>
 
 <td width="33%" align="center">
-<a href="https://docu-ai-omega.vercel.app/">
-<img src="https://api.microlink.io/?url=https://docu-ai-omega.vercel.app/&screenshot=true&meta=false&waitForTimeout=6000&embed=screenshot.url" width="100%"/>
+<a href="https://docuai-lab.vercel.app/">
+<img src="https://api.microlink.io/?url=https://docuai-lab.vercel.app/&screenshot=true&meta=false&waitForTimeout=6000&embed=screenshot.url" width="100%"/>
 <br><b>DocuAI</b>
 </a>
 <br><sub>AI document intelligence · RAG-powered assistant</sub>
 </td>
 
 <td width="33%" align="center">
-<a href="https://thoothukudi-copbot.vercel.app/">
-<img src="https://api.microlink.io/?url=https://thoothukudi-copbot.vercel.app/&screenshot=true&meta=false&embed=screenshot.url" width="100%"/>
-<br><b>CopBot</b>
+<a href="https://visentriq.vercel.app/">
+<img src="https://api.microlink.io/?url=https://visentriq.vercel.app/&screenshot=true&meta=false&waitForTimeout=6000&embed=screenshot.url" width="100%"/>
+<br><b>Visentriq</b>
 </a>
-<br><sub>Multilingual police assistant · AI operations</sub>
+<br><sub>Privacy-first visual intelligence platform</sub>
 </td>
 </tr>
 
@@ -105,7 +105,7 @@ $\large{\color{#B8B8B8}\text{Backend and AI Systems Engineer}}$
 
 <br>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dineshdinz12&bg_color=0a0a0a&color=D4AF37&line=D4AF37&point=ffffff&area=true&hide_border=true&hide_title=true" />
+<img width="100%" src="./profile/snake.svg" alt="Contribution snake" />
 
 </div>
 <br>
