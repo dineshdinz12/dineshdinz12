@@ -1,6 +1,6 @@
 <div align="center">
 
-$\Huge{\color{#D4AF37}\textbf{DINESH R}}$
+$\Huge{\color{#D4AF37}\textbf{DINESH RAMESH}}$
 
 $\large{\color{#B8B8B8}\text{Backend and AI Systems Engineer}}$
 
@@ -19,11 +19,11 @@ $\large{\color{#B8B8B8}\text{Backend and AI Systems Engineer}}$
 <table>
 <tr>
 <td width="33%" align="center">
-<a href="https://globalexport.vercel.app/">
-<img src="https://api.microlink.io/?url=https://globalexport.vercel.app/&screenshot=true&meta=false&embed=screenshot.url" width="100%"/>
+<a href="https://www.theglobalxport.tech/">
+<img src="https://api.microlink.io/?url=https://www.theglobalxport.tech/&screenshot=true&meta=false&embed=screenshot.url" width="100%"/>
 <br><b>GlobalXport</b>
 </a>
-<br><sub>AI export automation · 7 days → 4 hours</sub>
+<br><sub>AI export automation · target: 7 days → 4 hours</sub>
 </td>
 
 <td width="33%" align="center">
@@ -45,8 +45,8 @@ $\large{\color{#B8B8B8}\text{Backend and AI Systems Engineer}}$
 
 <tr>
 <td width="33%" align="center">
-<a href="https://heroforhumanity.com/">
-<img src="https://api.microlink.io/?url=https://heroforhumanity.com/&screenshot=true&meta=false&embed=screenshot.url" width="100%"/>
+<a href="https://www.hero4humanity.org/">
+<img src="https://api.microlink.io/?url=https://www.hero4humanity.org/&screenshot=true&meta=false&embed=screenshot.url" width="100%"/>
 <br><b>Hero4Humanity</b>
 </a>
 <br><sub>NGO platform · education, healthcare & empowerment</sub>
@@ -57,7 +57,7 @@ $\large{\color{#B8B8B8}\text{Backend and AI Systems Engineer}}$
 <img src="https://api.microlink.io/?url=https://tallyline.software/&screenshot=true&meta=false&waitForTimeout=6000&embed=screenshot.url" width="100%"/>
 <br><b>Tallyline</b>
 </a>
-<br><sub>Finance automation SaaS · month-end close</sub>
+<br><sub>Tracking and billing ledger · pallets, kegs &amp; crates</sub>
 </td>
 
 <td width="33%" align="center">
@@ -79,6 +79,13 @@ $\large{\color{#B8B8B8}\text{Backend and AI Systems Engineer}}$
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,java,ts,fastapi,nextjs,react,tailwind,docker,postgres,mongodb,redis,aws,gcp,git,linux&theme=dark" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" alt="Pinecone"/>
+<img src="https://img.shields.io/badge/FAISS-000000?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS"/>
+<img src="https://img.shields.io/badge/Qdrant-000000?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant"/>
 
 </div>
 
